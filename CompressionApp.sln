@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompressionClient", "practicaltask\CompressionClient.csproj", "{BB0620CE-D648-42AA-A48E-A878BC73C3CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompressionServer", "CompressionServer\CompressionServer.csproj", "{A27F760F-E8BC-405E-8409-1206E66D1F26}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB0620CE-D648-42AA-A48E-A878BC73C3CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB0620CE-D648-42AA-A48E-A878BC73C3CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB0620CE-D648-42AA-A48E-A878BC73C3CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB0620CE-D648-42AA-A48E-A878BC73C3CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A27F760F-E8BC-405E-8409-1206E66D1F26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A27F760F-E8BC-405E-8409-1206E66D1F26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A27F760F-E8BC-405E-8409-1206E66D1F26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A27F760F-E8BC-405E-8409-1206E66D1F26}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F72E06A-5D8A-4532-8AFB-BC7529A2DEDE}
+	EndGlobalSection
+EndGlobal

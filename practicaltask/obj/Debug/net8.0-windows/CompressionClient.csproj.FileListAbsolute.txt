@@ -1,0 +1,16 @@
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\bin\Debug\net8.0-windows\CompressionClient.exe
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\bin\Debug\net8.0-windows\CompressionClient.deps.json
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\bin\Debug\net8.0-windows\CompressionClient.runtimeconfig.json
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\bin\Debug\net8.0-windows\CompressionClient.dll
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\bin\Debug\net8.0-windows\CompressionClient.pdb
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\practicaltask.Form1.resources
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\CompressionClient.csproj.GenerateResource.cache
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\CompressionClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\CompressionClient.AssemblyInfoInputs.cache
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\CompressionClient.AssemblyInfo.cs
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\CompressionClient.csproj.CoreCompileInputs.cache
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\CompressionClient.dll
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\refint\CompressionClient.dll
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\CompressionClient.pdb
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\CompressionClient.genruntimeconfig.cache
+D:\college\سنه رابعه\Network Brogramming\CompressionApp\practicaltask\obj\Debug\net8.0-windows\ref\CompressionClient.dll
