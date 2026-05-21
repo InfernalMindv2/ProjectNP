@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ProjectNPAhmed\\ProjectNP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB0620CE-D648-42AA-A48E-A878BC73C3CC}|practicaltask\\CompressionClient.csproj|C:\\ProjectNPAhmed\\ProjectNP\\practicaltask\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BB0620CE-D648-42AA-A48E-A878BC73C3CC}|practicaltask\\CompressionClient.csproj|solutionrelative:practicaltask\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB0620CE-D648-42AA-A48E-A878BC73C3CC}|practicaltask\\CompressionClient.csproj|c:\\projectnpahmed\\projectnp\\practicaltask\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB0620CE-D648-42AA-A48E-A878BC73C3CC}|practicaltask\\CompressionClient.csproj|solutionrelative:practicaltask\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB0620CE-D648-42AA-A48E-A878BC73C3CC}|practicaltask\\CompressionClient.csproj|c:\\projectnpahmed\\projectnp\\practicaltask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB0620CE-D648-42AA-A48E-A878BC73C3CC}|practicaltask\\CompressionClient.csproj|solutionrelative:practicaltask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27F760F-E8BC-405E-8409-1206E66D1F26}|CompressionServer\\CompressionServer.csproj|c:\\projectnpahmed\\projectnp\\compressionserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27F760F-E8BC-405E-8409-1206E66D1F26}|CompressionServer\\CompressionServer.csproj|solutionrelative:compressionserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ProjectNPAhmed\\ProjectNP\\practicaltask\\Program.cs",
+              "RelativeDocumentMoniker": "practicaltask\\Program.cs",
+              "ToolTip": "C:\\ProjectNPAhmed\\ProjectNP\\practicaltask\\Program.cs",
+              "RelativeToolTip": "practicaltask\\Program.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAAAA0AAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:57:29.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\ProjectNPAhmed\\ProjectNP\\practicaltask\\Form1.cs",
+              "RelativeDocumentMoniker": "practicaltask\\Form1.cs",
+              "ToolTip": "C:\\ProjectNPAhmed\\ProjectNP\\practicaltask\\Form1.cs",
+              "RelativeToolTip": "practicaltask\\Form1.cs",
+              "ViewState": "AQIAAJAAAAAAAAAAAAAAAAoAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:51:03.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ProjectNPAhmed\\ProjectNP\\CompressionServer\\Program.cs",
+              "RelativeDocumentMoniker": "CompressionServer\\Program.cs",
+              "ToolTip": "C:\\ProjectNPAhmed\\ProjectNP\\CompressionServer\\Program.cs",
+              "RelativeToolTip": "CompressionServer\\Program.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAAAAQAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:51:03.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\ProjectNPAhmed\\ProjectNP\\practicaltask\\Form1.cs",
+              "RelativeDocumentMoniker": "practicaltask\\Form1.cs",
+              "ToolTip": "C:\\ProjectNPAhmed\\ProjectNP\\practicaltask\\Form1.cs [Design]",
+              "RelativeToolTip": "practicaltask\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:51:06.594Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

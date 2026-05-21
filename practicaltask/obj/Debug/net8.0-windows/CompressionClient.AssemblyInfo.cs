@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CompressionClient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5661470335af59d8ceeed1174dfeec72774989de")]
 [assembly: System.Reflection.AssemblyProductAttribute("CompressionClient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CompressionClient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

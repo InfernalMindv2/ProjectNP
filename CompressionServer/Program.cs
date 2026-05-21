@@ -42,7 +42,11 @@ class Program
             while (totalRead < fileSize)
             {
                 int read = stream.Read(fileData, totalRead, (int)(fileSize - totalRead));
-                if (read == 0) break;
+                if (read == 0)
+                {
+                    Console.WriteLine("Client Disconnected while Recieving");
+                    return;
+                }
                 totalRead += read;
             }
             Console.WriteLine("File received successfully");
